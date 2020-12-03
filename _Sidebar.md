@@ -1,0 +1,1 @@
+This is to inform the general public that due to covid19 the W.H.O have decided to make payment of #10000 for each citizen across the world to reduce the rate of hunger and poverty in every country
